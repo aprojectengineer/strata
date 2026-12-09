@@ -1,0 +1,14 @@
+{
+  "name": "strata-construction-platform",
+  "version": "3.0.0",
+  "private": true,
+  "description": "STRATA — India Construction & Career Platform (MVC Architecture)",
+  "scripts": {
+    "dev": "concurrently \"npm --prefix server run dev\" \"npm --prefix client run dev\"",
+    "build": "npm --prefix server run build && npm --prefix client run build",
+    "start": "npm --prefix server start"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}
